@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Awoke | Adani Pavilion</title>
+<meta name="claude:search" content="Slide by slide client presentation by Awoke of the Adani Group pavilion design for Vibrant Gujarat 2027, 16 by 55 metres. Move through rendered views, a clickable floor plan, zone details, materials, steel structure and LED sizes, or step inside and walk freely through the 3D model with a live map. Dark stage, mostly white design with walnut and brand-colour accents.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/png" href="img/awoke-events-swirl.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap">
+<style>
+/* One fixed look in every theme: the dark stage of the renders, white panels, yellow from the Awoke logo for actions */
+:root{color-scheme:light;--dark:#1a1c26;--ink:#1c130d;--soft:#65574c;--line:#e4dbd3;--go:#fbe52b;--g:linear-gradient(90deg,#0b74b0,#75479c 45%,#bd3861 75%,#f05228)}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--dark);color:var(--ink);font:17px/1.55 Poppins,system-ui,sans-serif;height:100vh;height:100dvh;overflow:hidden;display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+h1,h2,p,ul,dl,dd{margin:0}h1,h2{font-weight:600;line-height:1.1;text-wrap:balance}h1{font-size:clamp(30px,4.2vw,52px)}h2{font-size:clamp(27px,2.7vw,40px)}
+img{display:block}button{font:500 15px Poppins,system-ui,sans-serif;min-height:44px;padding:0 18px;border:0;border-radius:5px;background:#ffffff1f;color:#fff;cursor:pointer}
+button:hover{background:#ffffff38}button.go{background:var(--go);color:#1a1c26}button.go:hover{background:#fff27a}button:disabled{opacity:.35;cursor:default}
+:focus-visible{outline:3px solid #21b8f5;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>header,footer{background:var(--dark);color:#fff;display:flex;align-items:center;gap:12px;padding:8px max(2vw,14px)}header img{height:62px;width:auto;flex:none}header button,footer>button:not(#where){flex:none;white-space:nowrap}header p{font-size:15px;margin-right:auto;padding-left:14px;border-left:1px solid #ffffff40}@media(max-width:760px){header p{display:none}header img{height:52px;margin-right:auto}#full{display:none}}</style>
+<header><img src="img/awoke-events-logo.png" alt="Awoke" width="1160" height="507"><p>Adani Group pavilion, Vibrant Gujarat 2027</p><button id="full">Full screen</button><button class="go" data-walk="0">Walk in 3D</button></header>
+
+<style>
+#deck{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}#deck::-webkit-scrollbar{display:none}
+.s{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;height:100%;overflow-y:auto;background:#fff;display:grid;grid-template-columns:minmax(0,1.85fr) minmax(330px,1fr)}
+.s>img{width:100%;height:100%;object-fit:cover;background:#1b1d27}.t{padding:clamp(22px,3vw,48px);display:flex;flex-direction:column;justify-content:safe center;align-items:flex-start;gap:18px}
+.t ul{padding:0;list-style:none;width:100%}.t li{padding:11px 0;border-top:1px solid var(--line)}.t button{margin-top:4px}
+.zone{display:flex;align-items:center;gap:12px;font-weight:500}.zone b{color:#fff;width:44px;height:44px;display:grid;place-items:center;font-size:22px;font-weight:600}
+.cover{background:#1b1d27;color:#fff;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr)}.cover .t{padding-bottom:12px;gap:14px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;justify-content:stretch}.cover p{color:#d5d2d8;max-width:60ch}.cover>img{object-position:50% 85%}.acts{display:flex;gap:10px;flex-wrap:wrap}
+.wide{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto;align-content:safe center}.wide .t{padding-block:clamp(18px,3vh,34px)}.wide>img{height:auto}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px 32px;width:100%}.row dt{font-weight:600}.row dd{color:var(--soft);font-size:16px}.row.n dt{font:400 15px/1.4 Poppins,system-ui;color:var(--soft)}.row.n dd{font-size:30px;font-weight:600;color:var(--ink);line-height:1.2}
+.plan{position:relative;aspect-ratio:2600/944;width:min(100%,calc((100vh - 330px)*2.75));min-width:820px;overflow:hidden;margin:auto}.plan img{width:100%;margin-top:-6.15%}.plan button{position:absolute;background:none;border-radius:3px;min-height:0;padding:0;outline:3px solid transparent}.plan button:hover{outline-color:var(--ink)}.plan button:focus-visible{outline-color:#21b8f5}
+.scroll{overflow-x:auto;width:100%}.leds{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:0 56px;width:100%}.leds div{display:flex;gap:14px;border-top:1px solid var(--line);padding:11px 0;align-items:baseline}.leds dt{flex:1}.leds dd{font-weight:600;white-space:nowrap}.leds small{color:var(--soft);font-size:14px;white-space:nowrap}.note{font-size:15px;color:var(--soft)}
+.sw{display:grid;grid-template-columns:75fr 11fr repeat(4,3.5fr);height:clamp(110px,34vh,320px);width:100%}.sw i{display:block}.sw i:first-child{border:1px solid var(--line)}
+.end{background:#1b1d27;color:#fff;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}.end .t img{width:min(420px,90%);height:auto;margin-bottom:12px}
+@media(max-width:860px){.s,.end{grid-template-columns:minmax(0,1fr);align-content:start}.s>img{height:auto;aspect-ratio:16/10}.wide>img{aspect-ratio:auto}.cover{grid-template-rows:auto minmax(0,1fr)}.cover .t{grid-template-columns:minmax(0,1fr)}.cover>img{height:100%;aspect-ratio:auto;object-position:72% 80%}.end>img{order:-1}.leds div{flex-wrap:wrap;gap:0 14px}}
+</style>
+<main id="deck" tabindex="-1" aria-label="Presentation slides"><section class="s cover" id="cover"><div class="t"><div><h1>Adani Group pavilion, Vibrant Gujarat 2027</h1><p style="margin-top:12px">Design presented by Awoke</p></div><div class="acts"><button class="go" data-next>Start the presentation</button><button data-walk="0">Walk in 3D</button></div></div><img src="img/01_hero.jpg" alt="Pavilion seen from the front corner on the open side"></section></main>
+
+<style>footer{position:relative;padding-block:7px}footer::before{content:"";position:absolute;left:0;top:0;height:3px;width:var(--p,0);background:var(--g);transition:width .3s}#where{flex:1;text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#list{position:absolute;left:0;right:0;bottom:100%;max-height:70vh;overflow-y:auto;background:var(--dark);padding:18px max(2vw,14px);display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;z-index:3;box-shadow:0 -12px 40px #0008}#list button{padding:0 0 8px;text-align:left;background:none;min-height:0;font-size:14px;align-self:start}#list img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;margin-bottom:7px}#list [aria-current=true] img{outline:3px solid var(--go)}</style>
+<footer><div id="list" hidden></div><button id="prev">Back</button><button id="where" aria-expanded="false" aria-controls="list"></button><button id="next" class="go">Next</button></footer>
+
+<style>
+#w{position:fixed;inset:0;z-index:9;background:#14151b;color:#fff;overflow:hidden;user-select:none;-webkit-user-select:none}#w canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;display:block;cursor:grab}#w canvas:active{cursor:grabbing}
+.load{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:18px;text-align:center;padding:20px}.load img{width:120px;animation:spin 3s linear infinite}@keyframes spin{to{transform:rotate(-360deg)}}
+.hud{position:absolute;z-index:2}.tl{left:14px;top:14px;display:flex;gap:14px;align-items:center;background:#14151be0;padding:8px 16px 8px 10px;border-radius:6px}.tl img{height:52px;width:auto}#zone{font-weight:600;font-size:16px;line-height:1.3}
+.tr{right:14px;top:14px;display:grid;gap:10px;justify-items:end}.tr>button{background:#fff;color:var(--dark)}.map{position:relative;width:min(400px,calc(100vw - 28px));aspect-ratio:55/16;overflow:hidden;outline:3px solid #fff;cursor:pointer;background:#fff}.map img{position:absolute;max-width:none;width:114.24%;left:-5.8%;top:-34.74%}
+#me{position:absolute;width:20px;height:20px;margin:-10px;pointer-events:none}#me svg{display:block;width:100%;height:100%;overflow:visible}
+.pad{left:14px;bottom:84px;display:grid;grid-template-columns:repeat(3,54px);gap:6px}.pad button{height:54px;padding:0;font-size:22px;background:#14151bd0;touch-action:none}.pad button:first-child{grid-column:2}.pad button:nth-child(2){grid-column:1}
+.bar{left:0;right:0;bottom:0;background:#14151be8;display:flex;gap:8px;align-items:center;padding:10px 14px;overflow-x:auto}.bar button{flex:none}.bar input{flex:1 1 160px;min-width:110px;height:44px;accent-color:#fbe52b}.bar [aria-pressed=true]{background:#fff;color:var(--dark)}
+#tip{right:14px;bottom:84px;background:#14151bd0;border-radius:5px;padding:8px 14px;font-size:14px;max-width:min(340px,calc(100vw - 230px))}@media(max-width:700px){.tl{top:14px;padding:5px 10px;right:140px}.tl img{display:none}.tr{left:14px}.map{width:100%}#tip{display:none}.bar{flex-wrap:wrap}.bar input{order:-1;flex:1 0 100%}.bar button{flex:1;padding:0 6px;font-size:14px}.pad{bottom:132px}}
+</style>
+<section id="w" role="dialog" aria-modal="true" aria-label="Walk through the pavilion in 3D" hidden>
+<div class="load" id="load"><img src="img/awoke-events-swirl.png" alt=""><p id="msg">Loading the 3D pavilion</p></div>
+<div class="hud tl"><img src="img/awoke-events-logo.png" alt="Awoke"><span id="zone" aria-live="polite"></span></div>
+<div class="hud tr"><button id="close">Back to slides</button><div class="map" id="map" title="Click to jump there"><img src="img/plan.jpg" alt="Floor plan. Click a spot to jump there."><div id="me"><svg viewBox="-10 -10 20 20"><path d="M10 0L-7 8L-3 0L-7 -8Z" fill="#fbe52b" stroke="#111" stroke-width="2"/></svg></div></div></div>
+<div class="hud pad" id="pad"><button data-k="f" aria-label="Walk forward">↑</button><button data-k="l" aria-label="Turn left">←</button><button data-k="b" aria-label="Walk back">↓</button><button data-k="r" aria-label="Turn right">→</button></div>
+<p class="hud" id="tip">Drag to look around. Walk with the arrows or W A S D, or tap the floor.</p>
+<div class="hud bar"><button id="tour" class="go">Guided tour</button><input id="route" type="range" min="0" max="1000" value="0" aria-label="Position along the visitor route"><button data-m="over" aria-pressed="false">Overview</button><button data-m="roof" aria-pressed="false">Roof off</button><button data-m="steel" aria-pressed="false">Steel only</button></div>
+</section>
+
+<script>{
+const $=i=>document.getElementById(i),deck=$('deck');
+// Start points for the 3D walk: [x, y, look-at x, look-at y] in metres on the plan, or a mode name
+window.SPOTS={0:[-5,3,4,3],z2:[3.2,4.5,14,3.9],z1:[22,3.4,28.4,8],film:[28.4,13.2,28.4,0],z3:[36.9,3.7,47,5],z4:[52.2,12.8,43,12.8],z5:[20.6,13,9,12.8],vip:[28.4,23,28.4,8],side:[33,27,27,8],over:'over',steel:'steel'};
+const Z={1:'#75479c',2:'#0b74b0',3:'#bd3861',4:'#c4481d',5:'#8a4a1d'};
+const btn=(k,l)=>k?`<button data-walk="${k}" style="background:#1a1c26">${l}</button>`:'';
+const pic=(id,name,img,h,items,o={})=>({id,name,img,html:`<img src="img/${img}.jpg" alt="${h}"><div class="t">${o.z?`<p class="zone"><b style="background:${Z[o.z]}">${o.z}</b>${o.area}</p>`:''}<h2>${h}</h2><ul>${items.map(t=>`<li>${t}</li>`).join('')}</ul>${btn(o.k,o.l||'Walk here in 3D')}</div>`});
+const S=[{id:'cover',name:'Welcome',img:'01_hero'},
+pic('idea','The idea','02_birdseye','One walnut path links all five zones',['Visitors walk out along the closed wall, go around the centre installation and return along the open side','Nobody can skip a zone','16 × 55 m footprint, 4.0 m high, with a 116 m visitor route'],{k:'over',l:'See it from above in 3D'}),
+{id:'plan',name:'Floor plan',img:'plan',cls:'wide',html:`<div class="t"><h2>The plan gives every zone the area in the brief</h2><p>The five areas add up to 880 m², exactly 16 × 55 m. Select a zone to open its slide.</p></div><div class="scroll"><div class="plan"><img src="img/plan.jpg" alt="Dimensioned floor plan with five zones, visitor route, entrance, exit and emergency openings">${[['zone-2','Zone 2, Adani Enterprises',15.6,68.3,12.7,8.1],['growth-engine','Zone 1, Group and Growth Engine',42,54,16.8,8.1],['zone-3','Zone 3, Listed companies',66.6,68.3,12.6,8.1],['zone-4','Zone 4, Foundation',69.9,9.5,9.3,8.1],['zone-5','Zone 5, Realty, Digital, Education',16.2,22,16.6,8.1],['delegates','Delegates’ entrance',45.3,2,10,6]].map(b=>`<button data-to="${b[0]}" aria-label="${b[1]}" style="left:${b[2]}%;top:${b[3]}%;width:${b[4]}%;height:${b[5]}%"></button>`).join('')}</div></div><div class="t"><p class="note">Two staffed emergency openings of 2 m sit on the open side, subject to approval by the organiser’s fire team.</p></div>`},
+pic('entrance','Front entrance','03_entrance','Flowing portals start the journey',['Entrance and exit share the 16 m front, with the registration desk between them','Each portal carries a brand gradient band and a slatted walnut lining','The white backlit fascia dips in a wave behind the Adani logo'],{k:'0',l:'Walk in from here'}),
+pic('zone-2','Zone 2: Adani Enterprises','06_zone2','Adani Enterprises',['Seven priority businesses get hero displays: Airports, Defence, Solar, Wind, Data Centres, Green Hydrogen and Skills','The other nine get equal bays with a model, a screen and a name light, on one long gradient wall','The path weaves between the islands, so both sides are seen'],{z:2,area:'220 m²',k:'z2'}),
+pic('growth-engine','Zone 1: The Growth Engine','05_centre','The Growth Engine',['Three tilted steel orbits turn slowly around an LED core, carrying 12 business models','It stands on lit steps, an upturned Gujarat stepwell','Visitors pass it twice, once from each side'],{z:1,area:'250 m², centre installation',k:'z1'}),
+pic('group-film','Zone 1: Film and global map','14_zone1film','Group film and global map',['Curved LED wall for the Group film','Touch walls for the global map and Group timeline','Digital twin table and two AI information kiosks'],{z:1,area:'The same space, seen from the delegates’ side',k:'film'}),
+pic('zone-3','Zone 3: Listed companies','07_zone3','Listed companies',['Walnut portals for Ports, Power, Green Energy, Energy Solutions and Total Gas','Facing wall for Adani Enterprises, Ambuja, ACC and NDTV','Large port and energy models in the middle','Delegates’ lounge, store and control room behind the end wall'],{z:3,area:'210 m²',k:'z3'}),
+pic('zone-4','Zone 4: Foundation','08_zone4','Foundation and Vidya Mandir',['Warm light and colour, with three story screens','A walnut Tree of Impact holds beneficiary story cards','School desks where visitors can sit and try a lesson'],{z:4,area:'90 m²',k:'z4'}),
+pic('zone-5','Zone 5: Realty, Digital, Education','09_zone5','Realty, Digital and Education',['Realty model and immersive walkthrough screen','Three Adani One app kiosks','Separate screens for the International School and the University, just before the exit'],{z:5,area:'110 m²',k:'z5'}),
+pic('delegates','Delegates’ entrance','10_vip','Delegates get their own entrance',['In the middle of the 55 m side, between white jali screens','It opens directly onto the Growth Engine','The portal and wavy fascia match the main front, with the Adani logo above'],{k:'vip',l:'Walk in as a delegate'}),
+{id:'open-side',name:'The open side',img:'04_aisle',cls:'wide',html:`<img src="img/04_aisle.jpg" alt="Full 55 metre open side"><div class="t"><h2>The full 55 m side stays open to the hall</h2><p>From left to right: Foundation, the delegates’ entrance, then Realty and Education, under one continuous fascia.</p>${btn('side','See this side in 3D')}</div>`},
+{id:'materials',name:'Materials and colour',img:'03_entrance',cls:'wide',html:`<div class="t"><h2>75% white, 14% Adani brand colour, 11% walnut</h2><div class="sw">${['#fff','#4a2d1c','#0b74b0','#75479c','#bd3861','#f05228'].map(c=>`<i style="background:${c}"></i>`).join('')}</div><dl class="row">${[['Fascia','White backlit band, 720 mm deep, white soffit and a gradient light line'],['Walls','Fluted white panels. Walnut is kept for the entrance linings, registration desk and bay fins'],['Floor','White terrazzo finish with a 1.9 m walnut path'],['Colour','#0B74B0, #75479C and #BD3861, warming to orange, on the ring, portals and screens']].map(r=>`<div><dt>${r[0]}</dt><dd>${r[1]}</dd></div>`).join('')}</dl></div>`},
+pic('structure','Structure','12_structure','The roof stands on its own steel',['Nothing hangs from the hall','17 round columns, 160 mm, on base plates hidden under the platform','Steel frames inside the three entrance portals','8 cross trusses and a 13.2 m ring truss on 6 columns','Hidden posts inside the divider and about every 5 m in the 55 m wall','These are design sizes. A structural engineer will check loads, joints and stability before fabrication'],{k:'steel',l:'See the steel in 3D'}),
+{id:'screens',name:'LED and screens',img:'14_zone1film',cls:'wide',html:`<div class="t"><h2>LED and screen sizes</h2><dl class="leds">${[['Curved Group film wall','Zone 1','9.6 × 2.4 m'],['Centre ring, outer face','Zone 1','41.5 × 0.8 m'],['Centre ring, inner face','Zone 1','40 × 0.8 m'],['Growth Engine core, 360°','Zone 1','6.3 × 1.9 m'],['Map and timeline walls, 2','Zone 1','2.6 × 2.0 m'],['Priority business screens, 3','Zone 2','2.7 × 1.5 m'],['Business bay screens, 9','Zone 2','1.6 × 1.0 m'],['Company portals, 5','Zone 3','2.0 × 1.1 m'],['Company screens, 4','Zone 3','2.3 × 1.3 m'],['Story screens, 3','Zone 4','3.2 × 1.9 m'],['Realty and education screens, 3','Zone 5','3.4 × 1.9 m'],['Fascia tickers, 2','Outside','6.8 and 6.4 × 0.6 m'],['Registration wall','Front','3.4 × 1.7 m']].map(r=>`<div><dt>${r[0]}</dt><small>${r[1]}</small><dd>${r[2]}</dd></div>`).join('')}</dl><p class="note">Width × height of the active area. Icons, dates and map locations on the screens are placeholders for Adani’s teams to approve.</p></div>`},
+{id:'thank-you',name:'Walk through it',img:'10_vip',cls:'end',html:`<div class="t"><img src="img/awoke-events-logo.png" alt="Awoke"><h2>Thank you. Now walk through it yourself</h2><p>Move freely through all five zones, or take the guided tour from entrance to exit.</p><button class="go" data-walk="0">Walk in 3D</button></div><img src="img/10_vip.jpg" alt="Delegates’ entrance with the Growth Engine behind it">`}];
+deck.insertAdjacentHTML('beforeend',S.slice(1).map(s=>`<section class="s ${s.cls||''}" id="${s.id}" aria-label="${s.name}">${s.html}</section>`).join(''));
+$('list').innerHTML=S.map((s,i)=>`<button data-to="${s.id}"><img src="img/${s.img}.jpg" alt="" loading="lazy">${i+1}. ${s.name}</button>`).join('');
+let cur=0;const soft=!matchMedia('(prefers-reduced-motion:reduce)').matches;
+const show=i=>{cur=i;$('where').textContent=`${i+1} of ${S.length}: ${S[i].name}`;document.querySelector('footer').style.setProperty('--p',(i+1)/S.length*100+'%');$('prev').disabled=!i;$('next').disabled=i===S.length-1;[...$('list').children].forEach((b,n)=>b.setAttribute('aria-current',n===i));[...deck.children].forEach((e,n)=>e.inert=n!==i);try{history.replaceState(null,'','#'+S[i].id)}catch(e){}};
+const go=(i,jump)=>{i=Math.max(0,Math.min(S.length-1,i));const far=Math.abs(i-cur)>1;show(i);menu(false);deck.scrollTo({left:i*deck.clientWidth,behavior:jump||far||!soft?'instant':'smooth'})};
+const menu=o=>{$('list').hidden=!o;$('where').setAttribute('aria-expanded',o)};
+const byHash=()=>{const i=S.findIndex(s=>'#'+s.id===location.hash);if(i>=0&&i!==cur)go(i,true)};
+let tm;deck.addEventListener('scroll',()=>{clearTimeout(tm);tm=setTimeout(()=>{const i=Math.round(deck.scrollLeft/deck.clientWidth);if(i!==cur)show(i)},120)});
+const ro=new ResizeObserver(()=>deck.scrollTo({left:cur*deck.clientWidth,behavior:'instant'}));ro.observe(deck);
+let from;const walk=k=>{from=document.activeElement;menu(false);$('w').hidden=false;for(const e of document.querySelectorAll('header,main,footer'))e.inert=true;$('close').focus();window.walkTo=k;dispatchEvent(new CustomEvent('walk',{detail:k}))};
+const leave=()=>{$('w').hidden=true;for(const e of document.querySelectorAll('header,main,footer'))e.inert=false;dispatchEvent(new Event('leave'));from?.focus?.({preventScroll:true})};
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b){if(!e.target.closest('#list'))menu(false);return}if(b.dataset.walk)walk(b.dataset.walk);else if(b.dataset.to)go(S.findIndex(s=>s.id===b.dataset.to));else if('next'in b.dataset)go(1)});
+$('prev').onclick=()=>go(cur-1);$('next').onclick=()=>go(cur+1);$('where').onclick=()=>menu($('list').hidden);$('close').onclick=leave;
+const fs=document.documentElement;if(!document.fullscreenEnabled)$('full').hidden=true;$('full').onclick=()=>document.fullscreenElement?document.exitFullscreen():fs.requestFullscreen().catch(()=>{$('full').hidden=true});document.addEventListener('fullscreenchange',()=>{$('full').textContent=document.fullscreenElement?'Exit full screen':'Full screen'});
+addEventListener('keydown',e=>{if(!$('w').hidden){if(e.key==='Escape')leave();return}if(e.key==='Escape')return menu(false);const d={ArrowRight:1,PageDown:1,ArrowLeft:-1,PageUp:-1}[e.key];if(d){e.preventDefault();go(cur+d)}else if(e.key==='Home')go(0);else if(e.key==='End')go(S.length-1)});
+addEventListener('hashchange',byHash);show(Math.max(0,S.findIndex(s=>'#'+s.id===location.hash)));
+}</script>
+
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script type="module">
+const $=i=>document.getElementById(i),w=$('w'),msg=$('msg');
+const start=async()=>{
+const [T,{OrbitControls},{GLTFLoader},{MeshoptDecoder},{RoomEnvironment}]=await Promise.all(['three','three/addons/controls/OrbitControls.js','three/addons/loaders/GLTFLoader.js','three/addons/libs/meshopt_decoder.module.js','three/addons/environments/RoomEnvironment.js'].map(u=>import(u)));
+// Plan metres (x along 55 m, y from the closed wall, z up) to three.js space
+const P=(x,y,z)=>new T.Vector3(x,z,-y),EYE=1.68;
+const RT=new T.CatmullRomCurve3([[-5,2.95],[0,2.95],[3,2.95],[5.2,3.0],[8.0,2.9],[10.0,3.7],[10.8,5.75],[11.8,7.5],[14.0,8.0],[16.6,7.75],[18.4,6.4],[19.8,4.7],[22.2,3.6],[28.4,3.35],[34.2,3.6],[37.2,3.6],[40.2,2.9],[43.0,5.2],[45.6,7.9],[49.8,7.6],[52.7,9.4],[52.4,12.6],[49.0,13.4],[42.0,13.0],[36.0,12.55],[28.4,12.7],[21.0,12.9],[12.0,13.4],[4.0,13.85],[0,13.85],[-3,13.85]].map(p=>P(p[0],p[1],EYE)));RT.arcLengthDivisions=600;
+const LEN=RT.getLength(),RP=RT.getSpacedPoints(600);
+const r=new T.WebGLRenderer({antialias:true,powerPreference:'high-performance'});r.setPixelRatio(Math.min(devicePixelRatio,2));
+const sc=new T.Scene();sc.background=new T.Color(0x14151b);sc.fog=new T.Fog(0x14151b,70,190);sc.environment=new T.PMREMGenerator(r).fromScene(new RoomEnvironment(),.04).texture;sc.add(new T.HemisphereLight(0xffffff,0xdcdde2,.5));const dl=new T.DirectionalLight(0xfff1e0,.75);dl.position.set(-20,40,-40);sc.add(dl);
+const fl=new T.Mesh(new T.PlaneGeometry(500,500),new T.MeshStandardMaterial({color:0x1a1b21,roughness:.6}));fl.rotation.x=-Math.PI/2;fl.position.y=-.02;sc.add(fl);
+const cam=new T.PerspectiveCamera(60,1,.1,400),oc=new OrbitControls(cam,r.domElement);oc.maxPolarAngle=Math.PI*.49;oc.minDistance=4;oc.maxDistance=110;oc.enableDamping=true;oc.enabled=false;
+const parts={Upper:[],Base:[],Structure_hidden:[]};
+// Obstacle grid, 0.25 m cells, x -1..56 and y -1..17, built from the model itself
+const C=.25,GW=228,GH=72,grid=new Uint8Array(GW*GH),cell=(x,y)=>{const i=Math.floor((x+1)/C),j=Math.floor((y+1)/C);return i<0||j<0||i>=GW||j>=GH?-1:j*GW+i};
+const solid=async g=>{const a=new T.Vector3(),b=new T.Vector3(),c=new T.Vector3();g.updateMatrixWorld(true);let t0=performance.now();
+for(const o of [...parts.Base,...parts.Upper]){const p=o.geometry.attributes.position,ix=o.geometry.index,n=ix?ix.count:p.count,ms=[];if(o.isInstancedMesh)for(let k=0;k<o.count;k++){const m=new T.Matrix4();o.getMatrixAt(k,m);ms.push(m.premultiply(o.matrixWorld))}else ms.push(o.matrixWorld);
+for(const m of ms)for(let i=0;i<n;i+=3){if(i%6000===0&&performance.now()-t0>24){await new Promise(f=>setTimeout(f));t0=performance.now()}
+const q=k=>ix?ix.getX(k):k;a.fromBufferAttribute(p,q(i)).applyMatrix4(m);b.fromBufferAttribute(p,q(i+1)).applyMatrix4(m);c.fromBufferAttribute(p,q(i+2)).applyMatrix4(m);
+if(Math.max(a.y,b.y,c.y)<.45||Math.min(a.y,b.y,c.y)>1.7)continue;const s=Math.min(500,Math.ceil(Math.max(a.distanceTo(b),b.distanceTo(c),c.distanceTo(a))/.15))||1;
+for(let u=0;u<=s;u++)for(let v=0;v<=s-u;v++){const U=u/s,V=v/s,W=1-U-V,h=a.y*W+b.y*U+c.y*V;if(h<.45||h>1.7)continue;const k=cell(a.x*W+b.x*U+c.x*V,-(a.z*W+b.z*U+c.z*V));if(k>=0)grid[k]=1}}}
+for(const p of RP)for(let dx=-.75;dx<=.75;dx+=.25)for(let dy=-.75;dy<=.75;dy+=.25){const k=cell(p.x+dx,-p.z+dy);if(k>=0)grid[k]=0}};
+const hit=(x,y)=>{const k=cell(x,y);return k>=0&&grid[k]===1};
+const ok=(x,y)=>x>-14&&x<62&&y>.35&&y<32&&![[0,0],[.22,0],[-.22,0],[0,.22],[0,-.22]].some(d=>hit(x+d[0],y+d[1]));
+const near=(x,y)=>{for(let R=0;R<6;R+=.25)for(let a=0;a<6.28;a+=.4){const X=x+R*Math.cos(a),Y=y+R*Math.sin(a);if(ok(X,Y))return[X,Y]}return[x,y]};
+// State
+const M={x:-5,y:3,yaw:0,pitch:0},keys={};let mode='walk',layer='all',tour=false,u=0,ready=false,open=!w.hidden,last=0,glide=null;
+const place=()=>{const c=Math.cos(M.yaw),s=Math.sin(M.yaw);cam.position.copy(P(M.x,M.y,EYE));cam.lookAt(P(M.x+c,M.y+s,EYE+Math.tan(M.pitch)))};
+const press=()=>{for(const b of document.querySelectorAll('.bar [data-m]')){const m=b.dataset.m;b.setAttribute('aria-pressed',m==='over'?mode==='over':layer===m)}$('tour').textContent=tour?'Pause tour':'Guided tour';$('pad').hidden=mode==='over';$('tip').textContent=mode==='over'?'Drag to turn, scroll or pinch to zoom. Click the map to go inside.':'Drag to look around. Walk with the arrows or W A S D, or tap the floor.'};
+const setLayer=l=>{layer=l;parts.Upper.forEach(o=>o.visible=l==='all'||(l==='steel'&&/steel$/.test(o.name)));parts.Base.forEach(o=>o.visible=l!=='steel'||/terrazzo|epurple/.test(o.name));parts.Structure_hidden.forEach(o=>o.visible=l==='steel')};
+const over=()=>{mode='over';tour=false;glide=null;oc.enabled=true;const b=P(27,8,0),a=P(-1,38,26);if(cam.aspect<1.2)a.sub(b).multiplyScalar(1.7).add(b);cam.position.copy(a);oc.target.copy(b);oc.update()};
+const inside=()=>{mode='walk';oc.enabled=false;if(layer==='steel')setLayer('all')};
+const spot=(x,y,lx,ly)=>{inside();tour=false;glide=null;[M.x,M.y]=near(x,y);if(lx!=null)M.yaw=Math.atan2(ly-M.y,lx-M.x);M.pitch=0;sync()};
+const sync=()=>{let b=1e9,n=0;RP.forEach((p,i)=>{const d=(p.x-M.x)**2+(p.z+M.y)**2;if(d<b){b=d;n=i}});u=n/600;$('route').value=u*1000};
+const ride=()=>{const p=RT.getPointAt(u),q=RT.getPointAt(Math.min(1,u+.025));M.x=p.x;M.y=-p.z;let a=u>.975?Math.PI:Math.atan2(-q.z-M.y,q.x-M.x);let d=((a-M.yaw+Math.PI)%(2*Math.PI)+2*Math.PI)%(2*Math.PI)-Math.PI;return d};
+const goto=k=>{if(!ready)return;const s=window.SPOTS[k];setLayer('all');if(s==='over')over();else if(s==='steel'){setLayer('steel');over()}else spot(...s);press();if(tour)ride()};
+const zone=()=>{if(mode==='over')return layer==='steel'?'Steel structure':'Overview';const{x,y}=M;if(x<0)return'Front of the pavilion';if(y>16||x>55)return'Outside, open side';if(x<5&&y>5.2&&y<10.8)return'Registration';if(x<20.6)return y>10.8?'Zone 5: Realty, Digital, Education':'Zone 2: Adani Enterprises';if(x<36.2)return'Zone 1: Group and Growth Engine';return y>10.8?'Zone 4: Foundation and Vidya Mandir':'Zone 3: Listed companies'};
+const size=()=>{const W=w.clientWidth,H=w.clientHeight;if(!W||!H)return;r.setSize(W,H,false);cam.aspect=W/H;cam.fov=cam.aspect<1?72:60;cam.updateProjectionMatrix()};const ro=new ResizeObserver(size);ro.observe(w);
+const step=(dx,dy)=>{const was=!ok(M.x,M.y);let m=false;if(was||ok(M.x+dx,M.y)){M.x+=dx;m=true}if(was||ok(M.x,M.y+dy)){M.y+=dy;m=true}return m};
+let zt='';const frame=t=>{const d=Math.min(.05,(t-last)/1000);last=t;
+if(mode==='walk'){const f=(keys.f?1:0)-(keys.b?1:0),s=(keys.sr?1:0)-(keys.sl?1:0),tn=(keys.l?1:0)-(keys.r?1:0);
+if(f||s||tn){if(tour){tour=false;press()}glide=null;M.yaw+=tn*1.6*d;const c=Math.cos(M.yaw),n=Math.sin(M.yaw),v=2.6*d;if(f||s){step((c*f+n*s)*v,(n*f-c*s)*v);sync()}}
+else if(tour){u=Math.min(1,u+1.6*d/LEN);const e=ride();M.yaw+=e*Math.min(1,d*3);M.pitch*=1-Math.min(1,d*2);$('route').value=u*1000;if(u>=1){tour=false;press()}}
+else if(glide){const X=glide[0]-M.x,Y=glide[1]-M.y,L=Math.hypot(X,Y),v=Math.min(L,3.2*d);if(L<.08||!step(X/L*v,Y/L*v))glide=null;sync()}
+place()}else oc.update();
+const me=$('me');me.hidden=mode==='over';me.style.left=M.x/55*100+'%';me.style.top=(1-M.y/16)*100+'%';me.style.transform=`rotate(${-M.yaw}rad)`;
+const z=zone();if(z!==zt)$('zone').textContent=zt=z;r.render(sc,cam)};
+const run=()=>r.setAnimationLoop(ready&&open?frame:null);
+// Input
+const cv=r.domElement;let dn=null;cv.addEventListener('pointerdown',e=>{if(mode!=='walk')return;dn={x:e.clientX,y:e.clientY,m:0};cv.setPointerCapture(e.pointerId)});
+cv.addEventListener('pointermove',e=>{if(!dn||mode!=='walk')return;const dx=e.clientX-dn.x,dy=e.clientY-dn.y;dn.m+=Math.abs(dx)+Math.abs(dy);dn.x=e.clientX;dn.y=e.clientY;if(dn.m<6)return;if(tour){tour=false;press()}M.yaw+=dx*.0042;M.pitch=Math.max(-1,Math.min(1,M.pitch+dy*.0035))});
+cv.addEventListener('pointercancel',()=>dn=null);cv.addEventListener('pointerup',e=>{if(dn&&dn.m<6&&mode==='walk'){const b=cv.getBoundingClientRect(),rc=new T.Raycaster();rc.setFromCamera(new T.Vector2((e.clientX-b.left)/b.width*2-1,1-(e.clientY-b.top)/b.height*2),cam);const h=rc.ray.intersectPlane(new T.Plane(new T.Vector3(0,1,0),-.1),new T.Vector3());if(h&&h.distanceTo(cam.position)<20){tour=false;glide=[h.x,-h.z];press()}}dn=null});
+cv.addEventListener('wheel',e=>{if(mode!=='walk')return;e.preventDefault();tour=false;glide=null;const v=-Math.sign(e.deltaY)*.35;step(Math.cos(M.yaw)*v,Math.sin(M.yaw)*v);sync();press()},{passive:false});
+const K={ArrowUp:'f',KeyW:'f',ArrowDown:'b',KeyS:'b',ArrowLeft:'l',ArrowRight:'r',KeyA:'sl',KeyD:'sr'};
+addEventListener('keydown',e=>{if(!open||e.target.id==='route'||e.ctrlKey||e.metaKey)return;const k=K[e.code];if(k){keys[k]=1;e.preventDefault()}});addEventListener('keyup',e=>{const k=K[e.code];if(k)keys[k]=0});const clear=()=>{for(const k in keys)keys[k]=0};addEventListener('blur',clear);
+for(const b of $('pad').children){const k=b.dataset.k;b.onpointerdown=e=>{b.setPointerCapture(e.pointerId);keys[k]=1};b.onpointerup=b.onpointercancel=b.onlostpointercapture=()=>keys[k]=0;b.oncontextmenu=e=>e.preventDefault();b.onkeydown=e=>{if(e.key==='Enter'||e.key===' ')keys[k]=1};b.onkeyup=()=>keys[k]=0}
+$('tour').onclick=()=>{if(!ready)return;if(mode==='over'){inside();u=0}glide=null;tour=!tour;if(tour){if(u>=.999)u=0;const d=ride();M.yaw+=d}press()};
+$('route').oninput=e=>{if(!ready)return;inside();tour=false;glide=null;u=e.target.value/1000;M.yaw+=ride();M.pitch=0;press()};
+$('map').onclick=e=>{if(!ready)return;const b=$('map').getBoundingClientRect();spot((e.clientX-b.left)/b.width*55,(1-(e.clientY-b.top)/b.height)*16);press()};
+document.querySelector('.bar').addEventListener('click',e=>{const m=e.target.closest('[data-m]')?.dataset.m;if(!m||!ready)return;if(m==='over'){if(mode==='over')inside();else over()}else{const on=layer!==m;setLayer(on?m:'all');if(m==='steel'&&on)over()}press()});
+addEventListener('walk',e=>{open=true;size();goto(e.detail);run()});addEventListener('leave',()=>{open=false;tour=false;clear();run()});
+// Load
+const res=await fetch('pavilion.glb');if(!res.ok)throw Error('model '+res.status);const rd=res.body.getReader(),ch=[];let n=0;for(;;){const{done,value}=await rd.read();if(done)break;ch.push(value);n+=value.length;msg.textContent=`Loading the 3D pavilion, ${(n/1e6).toFixed(1)} of 14.9 MB`}
+msg.textContent='Preparing the walk';const L=new GLTFLoader();L.setMeshoptDecoder(MeshoptDecoder);const g=await L.parseAsync(await new Blob(ch).arrayBuffer(),'');
+g.scene.traverse(o=>{if(!o.isMesh)return;let n=o;while(n&&!/__/.test(n.name))n=n.parent;const k=n?n.name.split('__')[0]:'Base';if(n&&n!==o)o.name=n.name+'_'+o.name;(parts[k]||parts.Base).push(o);if(k==='Structure_hidden')o.visible=false;const m=o.material;if(m.map)m.map.anisotropy=8;if(m.emissiveMap){m.emissiveMap.anisotropy=8;m.envMapIntensity=.15}else m.envMapIntensity=.7});
+sc.add(g.scene);await solid(g.scene);w.prepend(cv);$('load').hidden=true;ready=true;size();press();if(open)goto(window.walkTo??0);run()};
+// Load ahead on desktop so the walk opens at once; on phones wait until it is asked for
+let begun=false;const begin=()=>{if(begun)return;begun=true;start().catch(e=>{console.error(e);document.querySelector('.load img').hidden=true;msg.textContent='The 3D walk could not open on this device. The slides show every view.'})};
+if(!w.hidden)begin();addEventListener('walk',begin);if(innerWidth>900&&!navigator.connection?.saveData)setTimeout(begin,1500);
+</script></body></html>
