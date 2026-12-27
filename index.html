@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Adani Group Pavilion Design</title>
+<meta name="claude:search" content="Interactive presentation of the Adani Group Pavilion Design for Vibrant Gujarat 2027, a 16 by 55 metre exhibition stall. It opens with the title, size and logos, tells the design story, and has numbered zone keys that jump to five zones and their sub-zones with pictures. A 3D walkthrough opens from every sub-zone. White page with Adani blue, purple and crimson colour fields.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap">
+<style>
+/* Adani brand colours only: blue, purple and crimson from the logo, magenta between them, a deep violet as the dark. One palette in both themes. */
+:root{color-scheme:light;--ink:#1d1436;--soft:#594f70;--b:#0b74b0;--p:#75479c;--m:#bd3861;--v:#9e2f8c;--g:linear-gradient(90deg,#0b74b0,#75479c 50%,#bd3861)}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}html{scroll-behavior:smooth;scroll-padding-top:62px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 Poppins,system-ui,sans-serif;overflow-x:clip}h1,h2,h3,p,ul,ol,figure,dl,dd{margin:0}ul,ol{padding:0;list-style:none}
+h1,h2,h3{font-weight:600;line-height:1.08;text-wrap:balance}h1{font-size:clamp(36px,4.6vw,64px)}h2{font-size:clamp(30px,3.8vw,50px)}h3{font-size:24px;line-height:1.2}
+img{display:block;width:100%;height:auto}a{color:inherit}.in{max-width:1360px;margin:auto;padding-inline:clamp(16px,3vw,40px)}
+button,.btn{font:500 16px/1.25 Poppins,system-ui,sans-serif;min-height:46px;padding:8px 20px;border:0;border-radius:6px;background:var(--ink);color:#fff;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}button:hover,.btn:hover{background:var(--p)}:focus-visible{outline:3px solid var(--m);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+<style>
+.cover{display:grid;grid-template-columns:minmax(0,43fr) minmax(0,57fr);min-height:min(76vh,760px)}.cover>div{padding-left:max(clamp(16px,3vw,40px),calc((100vw - 1360px)/2 + 40px))!important;padding:clamp(24px,3.4vw,56px) clamp(16px,3vw,48px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:clamp(16px,2vw,26px)}.cover .al{width:clamp(150px,15vw,230px)}.cover .ev{font-size:clamp(19px,1.7vw,25px);font-weight:500;color:var(--p);margin-top:10px}.cover>img{height:100%;object-fit:cover;object-position:52% 50%}
+.size{font-size:clamp(28px,2.9vw,42px);font-weight:600;line-height:1.1}.size small{display:block;font-size:17px;font-weight:400;color:var(--soft);margin-top:8px;line-height:1.5}.acts{display:flex;gap:10px;flex-wrap:wrap}.acts .btn{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}.acts .btn:hover{background:var(--ink);color:#fff}
+.by{background:var(--ink);color:#fff;border-top:8px solid;border-image:var(--g) 1}.by .in{display:flex;align-items:center;gap:clamp(18px,3vw,44px);padding-block:22px;flex-wrap:wrap}.by .in>p{font-size:19px;font-weight:500}.by img{width:min(300px,62vw)}.by span{margin-left:auto;color:#d9d0ea;font-size:16px;max-width:34ch}
+@media(max-width:640px){.by span{display:none}}@media(max-width:860px){.cover{grid-template-columns:minmax(0,1fr)}.cover>img{order:-1;height:44vh}.by span{margin-left:0}}
+</style>
+<header class="cover" id="top"><div><img class="al" src="img/adani.svg" alt="adani" width="1000" height="342"><div><h1>Adani Group Pavilion Design</h1><p class="ev">Vibrant Gujarat 2027</p></div><p class="size">16 m × 55 m<small>880 m², up to 4 m high, open on three sides</small></p><div class="acts"><button data-go="z1-drum">Walk through in 3D</button><a class="btn" href="#zones">See the five zones</a></div></div><img src="img/cover.jpg" alt="Aerial view of the whole pavilion: ivory walls, bronze pattern ribbon and five zones around a round centre" width="1600" height="900"></header>
+<div class="by"><div class="in"><p>Design presented by</p><img src="img/awoke.webp" alt="Awoke: the awakening of memorable experiences. Advertisement, events, exhibitions, activations" width="1159" height="504"><span>Press 1 to 5 on the keyboard at any time to jump to a zone.</span></div></div>
+
+<style>
+#keys{position:sticky;top:0;z-index:5;background:#fff;box-shadow:0 1px 0 #ddd6e8}#keys .in{display:flex;gap:4px;align-items:stretch;overflow-x:auto;scrollbar-width:none}#keys a,#keys button{flex:none;display:flex;align-items:center;gap:9px;min-height:56px;padding:0 13px;font-weight:500;font-size:15px;text-decoration:none;white-space:nowrap;border-bottom:4px solid transparent;border-top:4px solid transparent}#keys a:hover{border-bottom-color:var(--c,var(--ink))}#keys b{display:grid;place-content:center;width:28px;height:28px;border-radius:5px;background:var(--c);color:#fff;font-weight:600}#keys a[aria-current]{background:var(--c,var(--ink));color:#fff}#keys a[aria-current] b{background:#fff;color:var(--c)}#keys img{width:74px}#keys button{margin:6px 0 6px auto;min-height:44px;border:0}
+</style>
+<nav id="keys" aria-label="Zone keys"><div class="in"><a href="#top" aria-label="Back to the title"><img src="img/adani.svg" alt="" width="1000" height="342"></a><a href="#story">Design story</a><a href="#zone-1" data-n="1" style="--c:#1d1436"><b>1</b>Adani Group</a><a href="#zone-2" data-n="2" style="--c:#0b74b0"><b>2</b>Enterprises</a><a href="#zone-3" data-n="3" style="--c:#75479c"><b>3</b>Listed companies</a><a href="#zone-4" data-n="4" style="--c:#bd3861"><b>4</b>Foundation</a><a href="#zone-5" data-n="5" style="--c:#9e2f8c"><b>5</b>Realty, Digital &amp; Education</a><button data-go="z1-drum">3D walkthrough</button></div></nav>
+
+<style>
+#story{padding:clamp(48px,6vw,88px) 0 0}#story header{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 60px;align-items:end;margin-bottom:36px}#story header p{max-width:60ch}.ch{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.ch li{background:var(--c);color:#fff;display:flex;flex-direction:column}.ch img{aspect-ratio:4/3;object-fit:cover}.ch div{padding:22px clamp(16px,1.8vw,28px) 32px}.ch h3{font-size:30px}.ch p{margin-top:10px;font-size:16px}
+.crafts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px 32px;padding-block:44px clamp(48px,6vw,80px)}.crafts b{display:block;font-weight:600;font-size:18px}.crafts li{font-size:15.5px;line-height:1.5;color:var(--soft)}.crafts b{color:var(--ink)}
+@media(max-width:1000px){#story header{grid-template-columns:minmax(0,1fr)}.ch,.crafts{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.ch,.crafts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="story"><div class="in"><header><h2>Rooted in Gujarat, serving the world</h2><p>A thread begins in Gujarat. It meets others: one carries ships, one carries light, one carries water, one carries a child to school. Woven together, they open towards the sea and reach the world. The pavilion lets visitors walk along that thread.</p></header></div>
+<ol class="ch"><li style="--c:#0b74b0"><img src="img/gate.jpg" alt="" loading="lazy" width="1120" height="630"><div><h3>Root</h3><p>Every journey has a first place. For the Adani Group, that place is Gujarat. A Patola border begins at the gate and runs along the floor through every zone. It asks the visitor only to follow.</p></div></li><li style="--c:#75479c"><img src="img/pattern.jpg" alt="" loading="lazy" width="1120" height="630"><div><h3>Connect</h3><p>One bronze ribbon rises over an arch, dips, and rises over the next. It never breaks. It is cut like the stone jalis of Gujarat, which let light and air pass between two sides.</p></div></li><li style="--c:#9e2f8c"><img src="img/z1-drum.jpg" alt="" loading="lazy" width="1120" height="630"><div><h3>Grow</h3><p>The path opens into the centre. Thirty businesses form one ring around a drum of light, where a golden map of India glows inside the globe. Each name has its own colour. Together they make one circle.</p></div></li><li style="--c:#bd3861"><img src="img/z1-film.jpg" alt="" loading="lazy" width="1120" height="630"><div><h3>Serve</h3><p>Gujarat has always looked out to sea. Ships, turbines and a city at first light carry that horizon into the present. Visitors leave under the same arch, reading its line with new meaning.</p></div></li></ol>
+<div class="in"><ul class="crafts"><li><b>Jali</b>The ribbon outside pairs an eight-point star with a stepped diamond.</li><li><b>Patola</b>The woven border becomes a floor inlay that leads the way.</li><li><b>Arches and circles</b>Five arches outside and round gateways inside frame each move.</li><li><b>Bandhani</b>Tied dots are etched on the low guide glass at the centre.</li><li><b>Kutch lippan</b>One mirror medallion marks the Foundation wall.</li></ul></div></section>
+
+<style>
+#zones{background:var(--ink);color:#fff;padding:clamp(48px,6vw,84px) 0}#zones .top{display:flex;flex-wrap:wrap;gap:14px 60px;align-items:end;justify-content:space-between}#zones .top p{max-width:52ch;color:#d9d0ea}.scroll{overflow-x:auto;margin-top:30px}.map{position:relative;min-width:820px}.map a{position:absolute;text-decoration:none;background:color-mix(in srgb,var(--c) 14%,transparent);box-shadow:inset 0 0 0 3px var(--c);transition:background .2s}.map a:hover,.map a:focus-visible{background:color-mix(in srgb,var(--c) 45%,transparent)}.map span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--c);color:#fff;font-weight:500;font-size:15px;line-height:1.25;padding:7px 12px;border-radius:5px;white-space:nowrap}.map a:nth-child(2) span{top:47%}
+.io{display:flex;justify-content:center;gap:9%;min-width:820px;font-weight:500;padding-top:8px}.path{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));margin-top:26px}.path li{border-top:8px solid var(--c);padding:12px 12px 0 0;font-size:15.5px;line-height:1.4;font-weight:500}@media(max-width:800px){.path{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 0}}
+</style>
+<section id="zones"><div class="in"><div class="top"><h2>Five zones on one route</h2><p>One 128 m path passes through every zone and returns to the gate. Select a zone on the plan to go to it.</p></div><div class="scroll"><div class="map"><img src="plan.png" alt="Plan of the pavilion with the visitor route in orange" width="1650" height="480"><a href="#zone-1" style="--c:#1d1436;left:35.27%;top:0.00%;width:28.36%;height:100.00%"><span><b>1</b> Adani Group, 250 m²</span></a><a href="#zone-2" style="--c:#0b74b0;left:0.00%;top:0.00%;width:35.27%;height:71.00%"><span><b>2</b> Enterprises, 220 m²</span></a><a href="#zone-3" style="--c:#75479c;left:63.64%;top:0.00%;width:36.36%;height:65.62%"><span><b>3</b> Listed companies, 210 m²</span></a><a href="#zone-4" style="--c:#bd3861;left:0.00%;top:71.00%;width:35.27%;height:29.00%"><span><b>4</b> Foundation, 90 m²</span></a><a href="#zone-5" style="--c:#9e2f8c;left:63.64%;top:65.62%;width:36.36%;height:34.38%"><span><b>5</b> Realty, Digital &amp; Education, 110 m²</span></a></div><p class="io"><span>↑ Entry</span><span>Exit ↓</span></p></div>
+<ol class="path"><li style="--c:#fff">Arrive</li><li style="--c:#bd3861">4 Foundation</li><li style="--c:#0b74b0">2 Adani Enterprises</li><li style="--c:#b9a8dc">1 Adani Group</li><li style="--c:#75479c">3 Listed companies</li><li style="--c:#9e2f8c">5 Realty, Digital & Education</li><li style="--c:#fff">Exit</li></ol></div></section>
+
+<style>
+.zone{padding:clamp(40px,5vw,76px) 0}.zone:nth-of-type(odd){background:#f4f0fa}.zone header{display:grid;grid-template-columns:auto minmax(0,1.1fr) minmax(0,1fr) auto;gap:14px clamp(18px,3vw,44px);align-items:center;margin-bottom:28px}.no{display:grid;place-content:center;width:clamp(64px,7vw,100px);aspect-ratio:1;background:var(--c);color:#fff;font-size:clamp(38px,4.6vw,66px);font-weight:600;line-height:1;border-radius:8px}.say{color:var(--c);font-weight:600;font-size:20px;margin-top:8px}.ar{white-space:nowrap;color:var(--soft)}.ar b{font-size:44px;font-weight:600;line-height:1;color:var(--c)}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) 330px;background:var(--c);color:#fff}.stage figure{position:relative;grid-row:1/3}.stage figure img{aspect-ratio:16/9;object-fit:cover;height:100%}.stage img.in2{animation:f .45s}@keyframes f{from{opacity:.2}}.walk{position:absolute;left:18px;bottom:18px;background:#fff;color:var(--ink)}.walk:hover{background:var(--ink);color:#fff}
+.subs{display:flex;flex-direction:column;gap:2px;padding:14px 14px 0}.subs button{justify-content:flex-start;text-align:left;background:transparent;min-height:44px;padding:7px 14px;font-size:15.5px}.subs button:hover{background:#ffffff2b}.subs [aria-selected=true],.subs [aria-selected=true]:hover{background:#fff;color:var(--c);font-weight:600}.stage :focus-visible{outline-color:#fff}
+.cap{padding:18px 28px 24px;align-self:end}.cap h3{font-size:21px}.cap p{margin-top:8px;font-size:15.5px;line-height:1.5}.cap ul{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:12px;font-size:14px;font-weight:500}.cap li+li{border-left:1px solid #ffffff80;padding-left:16px}
+.long .stage{grid-template-columns:minmax(0,1fr) 380px}.long .stage .subs button{font-size:15px;padding-block:4px}@media(min-width:1061px){.long .stage figure{grid-row:1}.long .cap{grid-row:2;grid-column:1;align-self:start}.long .subs{grid-row:1/3;grid-column:2;justify-content:space-between;padding-bottom:14px}}
+@media(max-width:1060px){.stage,.long .stage{grid-template-columns:minmax(0,1fr)}.stage figure{grid-row:auto}.subs{flex-direction:row;overflow-x:auto;padding:12px}.subs button{flex:none;white-space:nowrap}.cap{padding:12px 20px 24px}.zone header{grid-template-columns:auto minmax(0,1fr)}.zone .lead{grid-column:1/-1}.ar{grid-column:1/-1}}
+</style>
+<section class="zone" id="zone-1" style="--c:#1d1436"><div class="in">
+<header><b class="no">1</b><div><h2>Adani Group</h2><p class="say">Touch one business. See them all.</p></div><p class="lead">The heart of the pavilion. Thirty businesses meet around one round LED drum, and every one can be explored from a single console.</p><p class="ar"><b>250</b> m²</p></header>
+<div class="stage"><figure><img src="img/z1-drum.jpg" alt="LED drum and canopy" width="1120" height="630" ><button class="walk" data-go="z1-drum">Walk here in 3D</button></figure>
+<div class="subs" role="tablist" aria-label="Sub-zones of Adani Group"><button role="tab" id="t-z1-drum" aria-selected="true" data-s="z1-drum">LED drum and canopy</button><button role="tab" id="t-z1-touch" aria-selected="false" data-s="z1-touch">Touch console</button><button role="tab" id="t-z1-film" aria-selected="false" data-s="z1-film">Group film wall</button><button role="tab" id="t-z1-twin" aria-selected="false" data-s="z1-twin">Digital twin table</button><button role="tab" id="t-z1-globe" aria-selected="false" data-s="z1-globe">Global footprint table</button><button role="tab" id="t-z1-welcome" aria-selected="false" data-s="z1-welcome">Welcome desk and guides</button></div>
+<div class="cap" aria-live="polite"><h3>LED drum and canopy</h3><p>A cylindrical screen, 10 m around, shows the globe, a golden map of India, ports, cities and clean energy. A white slatted canopy floats above it.</p><ul><li>Cylindrical LED</li><li>Slatted canopy</li><li>Overhead name ring</li></ul></div></div></div></section><section class="zone long" id="zone-2" style="--c:#0b74b0"><div class="in">
+<header><b class="no">2</b><div><h2>Adani Enterprises</h2><p class="say">Many skills, one purpose.</p></div><p class="lead">Sixteen business segments in a chain of curved bays. Each has its own screen and physical model.</p><p class="ar"><b>220</b> m²</p></header>
+<div class="stage"><figure><img src="img/z2-defence.jpg" alt="Defence &amp; Aerospace" width="1120" height="630" loading="lazy"><button class="walk" data-go="z2-defence">Walk here in 3D</button></figure>
+<div class="subs" role="tablist" aria-label="Sub-zones of Adani Enterprises"><button role="tab" id="t-z2-defence" aria-selected="true" data-s="z2-defence">Defence &amp; Aerospace</button><button role="tab" id="t-z2-airports" aria-selected="false" data-s="z2-airports">Airports</button><button role="tab" id="t-z2-roads" aria-selected="false" data-s="z2-roads">Road Transport and Water</button><button role="tab" id="t-z2-copper" aria-selected="false" data-s="z2-copper">Kutch Copper and Mining Services</button><button role="tab" id="t-z2-energy" aria-selected="false" data-s="z2-energy">Green Hydrogen and Solar</button><button role="tab" id="t-z2-wind" aria-selected="false" data-s="z2-wind">Wind</button><button role="tab" id="t-z2-resources" aria-selected="false" data-s="z2-resources">Commercial Mining and Resource Management</button><button role="tab" id="t-z2-data" aria-selected="false" data-s="z2-data">AdaniConneX</button><button role="tab" id="t-z2-skills" aria-selected="false" data-s="z2-skills">Skills &amp; Education</button><button role="tab" id="t-z2-consumer" aria-selected="false" data-s="z2-consumer">Petrochemicals, Agri Fresh and AMG Media</button></div>
+<div class="cap" aria-live="polite"><h3>Defence &amp; Aerospace</h3><p>A full experience centre with a UAV model, weapon wall, machine gun plinth, army mannequin and portfolio screen under a camouflage canopy.</p><ul><li>UAV systems</li><li>Small arms</li><li>Machine guns</li><li>Experience centre</li></ul></div></div></div></section><section class="zone" id="zone-3" style="--c:#75479c"><div class="in">
+<header><b class="no">3</b><div><h2>Listed companies</h2><p class="say">Each stands alone. All stand together.</p></div><p class="lead">Nine companies, each with a screen and a model, and a private lounge for senior guests.</p><p class="ar"><b>210</b> m²</p></header>
+<div class="stage"><figure><img src="img/z3-ports.jpg" alt="Adani Enterprises and Ports &amp; SEZ" width="1120" height="630" loading="lazy"><button class="walk" data-go="z3-ports">Walk here in 3D</button></figure>
+<div class="subs" role="tablist" aria-label="Sub-zones of Listed companies"><button role="tab" id="t-z3-ports" aria-selected="true" data-s="z3-ports">Adani Enterprises and Ports &amp; SEZ</button><button role="tab" id="t-z3-power" aria-selected="false" data-s="z3-power">Adani Power</button><button role="tab" id="t-z3-green" aria-selected="false" data-s="z3-green">Adani Green Energy</button><button role="tab" id="t-z3-grid" aria-selected="false" data-s="z3-grid">Adani Energy Solutions</button><button role="tab" id="t-z3-gas" aria-selected="false" data-s="z3-gas">Total Gas and NDTV</button><button role="tab" id="t-z3-cement" aria-selected="false" data-s="z3-cement">Ambuja Cements and ACC</button><button role="tab" id="t-z3-lounge" aria-selected="false" data-s="z3-lounge">VIP lounge</button></div>
+<div class="cap" aria-live="polite"><h3>Adani Enterprises and Ports &amp; SEZ</h3><p>A pair of globes opens the zone. Next to them, a working port in miniature with ships, cranes and containers.</p><ul><li>Adani Enterprises</li><li>Ports &amp; SEZ</li></ul></div></div></div></section><section class="zone" id="zone-4" style="--c:#bd3861"><div class="in">
+<header><b class="no">4</b><div><h2>Foundation &amp; Vidya Mandir</h2><p class="say">Every root is a person.</p></div><p class="lead">The first zone on the route. It begins with people: children, craftspeople and families.</p><p class="ar"><b>90</b> m²</p></header>
+<div class="stage"><figure><img src="img/z4-education.jpg" alt="Education and healthcare" width="1120" height="630" loading="lazy"><button class="walk" data-go="z4-education">Walk here in 3D</button></figure>
+<div class="subs" role="tablist" aria-label="Sub-zones of Foundation &amp; Vidya Mandir"><button role="tab" id="t-z4-education" aria-selected="true" data-s="z4-education">Education and healthcare</button><button role="tab" id="t-z4-livelihoods" aria-selected="false" data-s="z4-livelihoods">Livelihoods and women</button><button role="tab" id="t-z4-vidya" aria-selected="false" data-s="z4-vidya">Adani Vidya Mandir</button><button role="tab" id="t-z4-lippan" aria-selected="false" data-s="z4-lippan">Kutch lippan medallion</button></div>
+<div class="cap" aria-live="polite"><h3>Education and healthcare</h3><p>An open book with a growing plant stands for the Foundation’s work with children and families.</p><ul><li>Education</li><li>Healthcare</li></ul></div></div></div></section><section class="zone" id="zone-5" style="--c:#9e2f8c"><div class="in">
+<header><b class="no">5</b><div><h2>Realty, Digital &amp; Education</h2><p class="say">Where the world comes home.</p></div><p class="lead">The last stop before the exit looks at everyday life: a home, a phone, a classroom.</p><p class="ar"><b>110</b> m²</p></header>
+<div class="stage"><figure><img src="img/z5-realty.jpg" alt="Adani Realty" width="1120" height="630" loading="lazy"><button class="walk" data-go="z5-realty">Walk here in 3D</button></figure>
+<div class="subs" role="tablist" aria-label="Sub-zones of Realty, Digital &amp; Education"><button role="tab" id="t-z5-realty" aria-selected="true" data-s="z5-realty">Adani Realty</button><button role="tab" id="t-z5-one" aria-selected="false" data-s="z5-one">Adani One</button><button role="tab" id="t-z5-campus" aria-selected="false" data-s="z5-campus">International School and University</button></div>
+<div class="cap" aria-live="polite"><h3>Adani Realty</h3><p>A city block model with towers, streets and gardens, beside a walkthrough screen.</p><ul><li>City model</li><li>Walkthrough screen</li></ul></div></div></div></section>
+
+<style>
+#facts{padding:clamp(48px,6vw,84px) 0}#facts dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 36px;margin-top:32px}#facts dl div{border-top:4px solid;border-image:var(--g) 1;padding-top:14px}#facts dd{font-size:clamp(25px,2.4vw,34px);font-weight:600;line-height:1.15}#facts dt{color:var(--soft);font-size:16px;margin-top:6px}#facts dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end}#facts .note{margin-top:34px;font-size:15px;color:var(--soft);max-width:90ch}@media(max-width:900px){#facts dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+footer{background:var(--ink);color:#fff;border-top:8px solid;border-image:var(--g) 1}footer .in{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:28px clamp(24px,5vw,80px);align-items:center;padding-block:clamp(36px,4vw,56px)}footer .wl{background:#fff;padding:20px 24px;border-radius:8px}footer .wl img{width:180px}footer p{font-size:clamp(20px,2vw,28px);font-weight:600;line-height:1.25}footer small{display:block;font-size:15px;font-weight:400;color:#d9d0ea;margin-top:8px}footer .aw{width:min(270px,70vw)}footer .aw small{margin:0 0 10px}@media(max-width:860px){footer .in{grid-template-columns:minmax(0,1fr);justify-items:start}}
+</style>
+<section id="facts"><div class="in"><h2>The pavilion in numbers</h2><dl><div><dt>Stall size, 880 m²</dt><dd>16 × 55 m</dd></div><div><dt>Highest point</dt><dd>4.0 m</dd></div><div><dt>Pattern ribbon around three sides</dt><dd>82.6 m</dd></div><div><dt>Visitor route through all five zones</dt><dd>128 m</dd></div><div><dt>Cylindrical LED drum</dt><dd>10 × 2 m</dd></div><div><dt>Curved LED film wall</dt><dd>10.5 × 2.6 m</dd></div><div><dt>Businesses on the touch console</dt><dd>30</dd></div><div><dt>Main gate</dt><dd>11.2 m wide</dd></div></dl><p class="note">The structure stands on the floor, with steel posts inside the ivory walls and a free-standing centre ring on ten columns. A structural engineer must check it before fabrication. Screen content, business names, weapon names and the army display need Adani’s approval. India outline: Survey of India via DataMeet, CC BY 4.0, simplified. Icons: Tabler, MIT. 3D people: Microsoft Rocketbox, MIT.</p></div></section>
+<footer><div class="in"><div class="wl"><img src="img/adani.svg" alt="adani" width="1000" height="342"></div><p>Rooted in Gujarat. Building for the World.<small>Adani Group Pavilion Design, Vibrant Gujarat 2027, 16 m × 55 m</small></p><div class="aw"><small>Design presented by</small><img src="img/awoke.webp" alt="Awoke" loading="lazy" width="1159" height="504"></div></div></footer>
+
+<style>
+#w{position:fixed;inset:0;z-index:9;background:#120c22;color:#fff;user-select:none;-webkit-user-select:none}#w canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;display:block;cursor:grab;outline:0}
+#ld{position:absolute;inset:0;display:grid;place-content:center;gap:14px;text-align:center;padding:20px}#ld i{display:block;width:240px;height:5px;background:linear-gradient(#fff,#fff) 0/var(--v,0%) no-repeat #ffffff30;margin:auto}
+.h{position:absolute;z-index:2}#w button{background:#1d1436ee;min-height:44px;padding:0 15px;font-size:15px;white-space:nowrap}#w button:hover{background:var(--p)}#w [aria-pressed=true],#w [aria-pressed=true]:hover{background:#fff;color:var(--ink)}#w :focus-visible{outline-color:#fff}
+#tl{left:14px;top:14px;display:grid;gap:8px;justify-items:start;max-width:min(380px,calc(100vw - 120px))}#zn{background:#1d1436ee;border-radius:6px;padding:9px 16px;font-weight:600}#w #cl{right:14px;top:14px;background:var(--m)}#mini{right:14px;top:66px;width:min(320px,34vw);cursor:pointer;border-radius:4px;overflow:hidden}#me{position:absolute;width:14px;height:14px;margin:-7px;border-radius:50%;background:var(--m);border:2px solid #fff;pointer-events:none}
+#ent{background:#1d1436ee;border-radius:6px;padding:12px 16px;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}#ent b{flex-basis:100%;font-size:19px;font-weight:600}#entg{flex-basis:100%;margin-bottom:6px}#w #ent button{background:var(--p)}
+#foot{left:0;right:0;bottom:0;padding:10px 14px 12px;display:grid;gap:7px;background:linear-gradient(#120c2200,#120c22cc)}#foot>div{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;justify-content:safe center;padding:3px}#foot button{flex:none}#w #zs button{box-shadow:inset 0 -4px 0 var(--c)}#w #zs [aria-pressed=true]{background:var(--c);color:#fff;box-shadow:inset 0 0 0 2px #fff}
+#pad{left:14px;bottom:126px;display:grid;grid-template-columns:repeat(3,48px);gap:5px}#w #pad button{padding:0;font-size:20px;touch-action:none}#pad button:first-child{grid-column:2}#pad button:nth-child(2){grid-column:1}#tip{right:14px;bottom:126px;background:#1d1436ee;border-radius:6px;padding:8px 14px;font-size:14px;max-width:290px}@media(max-width:900px){#tip{display:none}}
+</style>
+<div id="w" role="dialog" aria-modal="true" aria-label="3D walkthrough" hidden><div id="ld"><p id="msg">Loading the 3D pavilion</p><i id="pb"></i></div>
+<div class="h" id="tl"><p id="zn" aria-live="polite">3D walkthrough</p><div id="ent" hidden><b id="entn"></b><span id="entg"></span><button id="entz">Go to its display</button><button id="entx">Clear</button></div></div><button class="h" id="cl">Close 3D</button>
+<div class="h" id="mini"><img src="plan.png" alt="Plan. Select a spot to jump there." width="1650" height="480"><div id="me"></div></div>
+<div class="h" id="pad"><button data-k="f" aria-label="Forward">↑</button><button data-k="l" aria-label="Turn left">←</button><button data-k="b" aria-label="Back">↓</button><button data-k="r" aria-label="Turn right">→</button></div><p class="h" id="tip"></p>
+<div class="h" id="foot"><div id="ss" aria-label="Sub-zones"></div><div id="zs" aria-label="Zones"></div></div>
+<div hidden><button id="tour"></button><button id="over"></button><button id="steel"></button></div></div>
+
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script type="module">
+const $=i=>document.getElementById(i),w=$('w'),qa=(s,e=document)=>[...e.querySelectorAll(s)];
+// zones and sub-zones: k = picture name, v = 3D start spot [x, y, look-at x, look-at y] in metres
+const Z=[
+{
+"n": 1,
+"c": "#1d1436",
+"name": "Adani Group",
+"sub": [
+{
+"k": "z1-drum",
+"t": "LED drum and canopy",
+"d": "A cylindrical screen, 10 m around, shows the globe, a golden map of India, ports, cities and clean energy. A white slatted canopy floats above it.",
+"g": [
+"Cylindrical LED",
+"Slatted canopy",
+"Overhead name ring"
+],
+"v": [
+27.3,
+13.0,
+27.8,
+7.9
+]
+},
+{
+"k": "z1-touch",
+"t": "Touch console",
+"d": "Thirty panels form one continuous ring, 6.7 m across. Each carries a business name and icon. Touch one to open its story.",
+"g": [
+"30 businesses",
+"All-round access"
+],
+"v": [
+28.9,
+3.3,
+27.9,
+7.6
+]
+},
+{
+"k": "z1-film",
+"t": "Group film wall",
+"d": "A curved screen, 10.5 × 2.6 m, carries the line “Rooted in Gujarat. Building for the World.”",
+"g": [
+"Curved LED",
+"Group film"
+],
+"v": [
+31.6,
+4.6,
+26.6,
+0.7
+]
+},
+{
+"k": "z1-twin",
+"t": "Digital twin table",
+"d": "Port, wind, solar, airport, grid, power and city models stand on one live table, shown as a single connected system.",
+"g": [
+"Seven models",
+"Live data table"
+],
+"v": [
+32.6,
+6.2,
+34.2,
+8.5
+]
+},
+{
+"k": "z1-globe",
+"t": "Global footprint table",
+"d": "A globe on a round touch table shows where the Group works around the world.",
+"g": [
+"Globe",
+"Touch table"
+],
+"v": [
+23.2,
+9.5,
+21.3,
+7.9
+]
+},
+{
+"k": "z1-welcome",
+"t": "Welcome desk and guides",
+"d": "Hosts greet visitors at the gate. Two AI guides answer questions in English, Gujarati and Hindi.",
+"g": [
+"Reception",
+"2 AI guides",
+"3 languages"
+],
+"v": [
+29.6,
+16.9,
+27.4,
+12.9
+]
+}
+]
+},
+{
+"n": 2,
+"c": "#0b74b0",
+"name": "Enterprises",
+"sub": [
+{
+"k": "z2-defence",
+"t": "Defence & Aerospace",
+"d": "A full experience centre with a UAV model, weapon wall, machine gun plinth, army mannequin and portfolio screen under a camouflage canopy.",
+"g": [
+"UAV systems",
+"Small arms",
+"Machine guns",
+"Experience centre"
+],
+"v": [
+46.4,
+6.0,
+45.75,
+0.3
+]
+},
+{
+"k": "z2-airports",
+"t": "Airports",
+"d": "A terminal model with apron and control tower stands in front of a 3.2 m screen.",
+"g": [
+"Large LED",
+"Terminal model"
+],
+"v": [
+53.3,
+4.6,
+51.9,
+0.2
+]
+},
+{
+"k": "z2-roads",
+"t": "Road Transport and Water",
+"d": "Two round screens, each with its own model on a pedestal.",
+"g": [
+"Road Transport",
+"Water"
+],
+"v": [
+52.9,
+6.5,
+49.7,
+8.6
+]
+},
+{
+"k": "z2-copper",
+"t": "Kutch Copper and Mining Services",
+"d": "Copper coils and an open-pit mine in miniature, on the back of the Defence wing.",
+"g": [
+"Kutch Copper",
+"Mining Services"
+],
+"v": [
+45.9,
+7.9,
+49.5,
+8.6
+]
+},
+{
+"k": "z2-energy",
+"t": "Green Hydrogen and Solar",
+"d": "Storage spheres, electrolysers and a solar field show how clean energy is made.",
+"g": [
+"Green Hydrogen",
+"Solar"
+],
+"v": [
+44.4,
+6.9,
+44.4,
+11.4
+]
+},
+{
+"k": "z2-wind",
+"t": "Wind",
+"d": "Tall turbines stand on a green landscape model.",
+"g": [
+"Wind"
+],
+"v": [
+39.7,
+4.3,
+41.7,
+0.2
+]
+},
+{
+"k": "z2-resources",
+"t": "Commercial Mining and Resource Management",
+"d": "A haul truck and a bulk carrier tell the story from pit to port.",
+"g": [
+"Commercial Mining",
+"Resource Management"
+],
+"v": [
+40.0,
+3.6,
+43.2,
+2.9
+]
+},
+{
+"k": "z2-data",
+"t": "AdaniConneX",
+"d": "A data centre model and a large screen explain the digital backbone.",
+"g": [
+"Data centres"
+],
+"v": [
+42.6,
+7.0,
+39.2,
+8.6
+]
+},
+{
+"k": "z2-skills",
+"t": "Skills & Education",
+"d": "A robotic arm shows the skills that industry needs next.",
+"g": [
+"Robotics",
+"Training"
+],
+"v": [
+38.4,
+4.7,
+37.0,
+0.2
+]
+},
+{
+"k": "z2-consumer",
+"t": "Petrochemicals, Agri Fresh and AMG Media",
+"d": "Three round screens close the zone.",
+"g": [
+"Petrochemicals",
+"Agri Fresh",
+"AMG Media"
+],
+"v": [
+36.1,
+9.9,
+38.9,
+7.9
+]
+}
+]
+},
+{
+"n": 3,
+"c": "#75479c",
+"name": "Listed companies",
+"sub": [
+{
+"k": "z3-ports",
+"t": "Adani Enterprises and Ports & SEZ",
+"d": "A pair of globes opens the zone. Next to them, a working port in miniature with ships, cranes and containers.",
+"g": [
+"Adani Enterprises",
+"Ports & SEZ"
+],
+"v": [
+18.6,
+4.0,
+15.4,
+0.3
+]
+},
+{
+"k": "z3-power",
+"t": "Adani Power",
+"d": "A generating station model on the curved dividing wall.",
+"g": [
+"Power"
+],
+"v": [
+8.9,
+4.7,
+12.1,
+2.5
+]
+},
+{
+"k": "z3-green",
+"t": "Adani Green Energy",
+"d": "A solar field model beneath a large screen.",
+"g": [
+"Green Energy"
+],
+"v": [
+10.7,
+4.8,
+8.0,
+0.2
+]
+},
+{
+"k": "z3-grid",
+"t": "Adani Energy Solutions",
+"d": "Pylons and lines follow power from the station to the city.",
+"g": [
+"Transmission",
+"Distribution"
+],
+"v": [
+10.6,
+6.0,
+7.3,
+8.2
+]
+},
+{
+"k": "z3-gas",
+"t": "Total Gas and NDTV",
+"d": "Two round screens with models for city gas and news media.",
+"g": [
+"Adani Total Gas",
+"NDTV"
+],
+"v": [
+4.0,
+7.0,
+7.0,
+8.0
+]
+},
+{
+"k": "z3-cement",
+"t": "Ambuja Cements and ACC",
+"d": "A cement plant and a concrete mixer, side by side on the closed wall.",
+"g": [
+"Ambuja Cements",
+"ACC"
+],
+"v": [
+3.9,
+5.1,
+3.2,
+0.2
+]
+},
+{
+"k": "z3-lounge",
+"t": "VIP lounge",
+"d": "A quiet room behind an arched wall with a jali window, with its own short way to the centre.",
+"g": [
+"Private seating",
+"Jali window"
+],
+"v": [
+19.1,
+7.35,
+16.4,
+9.4
+]
+}
+]
+},
+{
+"n": 4,
+"c": "#bd3861",
+"name": "Foundation",
+"sub": [
+{
+"k": "z4-education",
+"t": "Education and healthcare",
+"d": "An open book with a growing plant stands for the Foundation’s work with children and families.",
+"g": [
+"Education",
+"Healthcare"
+],
+"v": [
+39.4,
+14.3,
+37.7,
+11.4
+]
+},
+{
+"k": "z4-livelihoods",
+"t": "Livelihoods and women",
+"d": "Clay, thread and handwork celebrate the skills of women and rural communities.",
+"g": [
+"Livelihoods",
+"Women"
+],
+"v": [
+42.8,
+14.3,
+41.2,
+11.4
+]
+},
+{
+"k": "z4-vidya",
+"t": "Adani Vidya Mandir",
+"d": "A large screen and model tell the story of schooling for bright children from low-income homes.",
+"g": [
+"Schools"
+],
+"v": [
+46.4,
+14.3,
+44.6,
+11.4
+]
+},
+{
+"k": "z4-lippan",
+"t": "Kutch lippan medallion",
+"d": "A 2.4 m clay relief set with small round mirrors, made in the manner of Kutch. Every visitor appears in it.",
+"g": [
+"Lippan craft",
+"Mirror work"
+],
+"v": [
+49.8,
+14.2,
+48.2,
+11.4
+]
+}
+]
+},
+{
+"n": 5,
+"c": "#9e2f8c",
+"name": "Realty, Digital & Education",
+"sub": [
+{
+"k": "z5-realty",
+"t": "Adani Realty",
+"d": "A city block model with towers, streets and gardens, beside a walkthrough screen.",
+"g": [
+"City model",
+"Walkthrough screen"
+],
+"v": [
+4.6,
+13.9,
+7.0,
+10.9
+]
+},
+{
+"k": "z5-one",
+"t": "Adani One",
+"d": "Three app stations let visitors try Adani One for themselves.",
+"g": [
+"3 app stations"
+],
+"v": [
+12.6,
+13.5,
+10.1,
+10.7
+]
+},
+{
+"k": "z5-campus",
+"t": "International School and University",
+"d": "Two campus models with large screens, side by side.",
+"g": [
+"International School",
+"University"
+],
+"v": [
+15.7,
+14.2,
+15.6,
+10.6
+]
+}
+]
+}
+];
+const SUB=Object.fromEntries(Z.flatMap(z=>z.sub.map(s=>[s.k,s])));
+// sub-zone tabs
+const pickSub=k=>{const s=SUB[k],z=$('zone-'+k[1]),im=z.querySelector('figure img');for(const b of qa('[data-s]',z))b.setAttribute('aria-selected',b.dataset.s===k);im.src='img/'+k+'.jpg';im.alt=s.t;im.classList.remove('in2');void im.offsetWidth;im.classList.add('in2');z.querySelector('.walk').dataset.go=k;const c=z.querySelector('.cap');c.children[0].textContent=s.t;c.children[1].textContent=s.d;c.children[2].replaceChildren(...s.g.map(g=>Object.assign(document.createElement('li'),{textContent:g})))};
+for(const l of qa('.subs')){const bs=qa('button',l);bs.forEach((b,i)=>{b.onclick=()=>pickSub(b.dataset.s);b.onkeydown=e=>{const d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();const n=bs[(i+d+bs.length)%bs.length];n.focus();n.click()}}})}
+// highlight the zone key in view
+const spy=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){for(const a of qa('#keys a'))a.toggleAttribute('aria-current',a.hash==='#'+e.target.id);const a=document.querySelector('#keys a[aria-current]');if(a){const p=a.closest('.in');p.scrollTo({left:a.offsetLeft-60})}}},{rootMargin:'-45% 0px -50% 0px'});for(const s of qa('section'))spy.observe(s);
+// 3D walkthrough
+const S={"z1-drum": [27.3, 13.0, 27.8, 7.9], "z1-touch": [28.9, 3.3, 27.9, 7.6], "z1-film": [31.6, 4.6, 26.6, 0.7], "z1-twin": [32.6, 6.2, 34.2, 8.5], "z1-globe": [23.2, 9.5, 21.3, 7.9], "z1-welcome": [29.6, 16.9, 27.4, 12.9], "z2-defence": [46.4, 6.0, 45.75, 0.3], "z2-airports": [53.3, 4.6, 51.9, 0.2], "z2-roads": [52.9, 6.5, 49.7, 8.6], "z2-copper": [45.9, 7.9, 49.5, 8.6], "z2-energy": [44.4, 6.9, 44.4, 11.4], "z2-wind": [39.7, 4.3, 41.7, 0.2], "z2-resources": [40.0, 3.6, 43.2, 2.9], "z2-data": [42.6, 7.0, 39.2, 8.6], "z2-skills": [38.4, 4.7, 37.0, 0.2], "z2-consumer": [36.1, 9.9, 38.9, 7.9], "z3-ports": [18.6, 4.0, 15.4, 0.3], "z3-power": [8.9, 4.7, 12.1, 2.5], "z3-green": [10.7, 4.8, 8.0, 0.2], "z3-grid": [10.6, 6.0, 7.3, 8.2], "z3-gas": [4.0, 7.0, 7.0, 8.0], "z3-cement": [3.9, 5.1, 3.2, 0.2], "z3-lounge": [19.1, 7.35, 16.4, 9.4], "z4-education": [39.4, 14.3, 37.7, 11.4], "z4-livelihoods": [42.8, 14.3, 41.2, 11.4], "z4-vidya": [46.4, 14.3, 44.6, 11.4], "z4-lippan": [49.8, 14.2, 48.2, 11.4], "z5-realty": [4.6, 13.9, 7.0, 10.9], "z5-one": [12.6, 13.5, 10.1, 10.7], "z5-campus": [15.7, 14.2, 15.6, 10.6], "gate": [28, 21, 27.8, 8]},ENT=[["Airports", 2], ["Road Transport", 2], ["Water", 2], ["Defence & Aerospace", 2], ["Kutch Copper", 2], ["Mining Services", 2], ["Green Energy", 3], ["Solar", 2], ["Wind", 2], ["Ports & SEZ", 3], ["Power", 3], ["Energy Solutions", 3], ["Total Gas", 3], ["Ambuja Cements", 3], ["ACC", 3], ["NDTV", 3], ["AdaniConneX", 2], ["Green Hydrogen", 2], ["Petrochemicals", 2], ["Commercial Mining", 2], ["Resource Management", 2], ["Skills & Education", 2], ["Agri Fresh", 2], ["AMG Media", 2], ["Realty", 5], ["Adani One", 5], ["International School", 5], ["University", 5], ["Adani Foundation", 4], ["Vidya Mandir", 4]],ENTGO=["z2-airports", "z2-roads", "z2-roads", "z2-defence", "z2-copper", "z2-copper", "z3-green", "z2-energy", "z2-wind", "z3-ports", "z3-power", "z3-grid", "z3-gas", "z3-cement", "z3-cement", "z3-gas", "z2-data", "z2-energy", "z2-consumer", "z2-resources", "z2-resources", "z2-skills", "z2-consumer", "z2-consumer", "z5-realty", "z5-one", "z5-campus", "z5-campus", "z4-education", "z4-vidya"];let api,from;
+const chips=k=>{const n=k&&k[0]==='z'?+k[1]:0;for(const b of qa('#zs [data-z]'))b.setAttribute('aria-pressed',+b.dataset.z===n);if(n&&$('ss').dataset.n!=n){$('ss').dataset.n=n;$('ss').replaceChildren(...Z[n-1].sub.map(s=>{const b=document.createElement('button');b.textContent=s.t;b.dataset.v=s.k;b.onclick=()=>api?.show(s.k);return b}))}for(const b of qa('#ss button'))b.setAttribute('aria-pressed',b.dataset.v===k);$('ss').hidden=!n&&!$('ss').dataset.n};
+$('zs').append(...Z.map(z=>{const b=document.createElement('button');b.textContent=z.n+'. '+z.name;b.dataset.z=z.n;b.style.setProperty('--c',z.c==='#1d1436'?'#5b45a0':z.c);b.onclick=()=>api?.show(z.sub[0].k);return b}));
+for(const [i,t] of [['tour','Guided tour'],['over','Overview'],['steel','Structure']]){const b=$(i);b.textContent=t;b.setAttribute('aria-pressed',false);$('zs').append(b)}
+const shut=()=>{w.hidden=true;document.body.style.overflow='';api?.stop();from?.focus?.({preventScroll:true})};$('cl').onclick=shut;
+const open3d=async k=>{from=document.activeElement;w.hidden=false;document.body.style.overflow='hidden';$('cl').focus();chips(k);try{api??=await boot();if(!w.hidden)api.start(k);window.__v=api}catch(x){console.error(x);$('msg').textContent='The 3D view could not load here. The pictures on the page show the same design.';$('pb').hidden=true}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)open3d(b.dataset.go)});
+addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;if(e.key==='Escape'&&!w.hidden)return shut();if(e.key>='1'&&e.key<='5'&&e.key.length===1){if(!w.hidden)api?.show(Z[e.key-1].sub[0].k);else $('zone-'+e.key).scrollIntoView()}});
+async function boot(){
+const [T,{OrbitControls},{GLTFLoader},{MeshoptDecoder},{RoomEnvironment}]=await Promise.all(['three','three/addons/controls/OrbitControls.js','three/addons/loaders/GLTFLoader.js','three/addons/libs/meshopt_decoder.module.js','three/addons/environments/RoomEnvironment.js'].map(u=>import(u)));
+const nav=await(await fetch('nav.json')).json(),bits=Uint8Array.from(atob(nav.grid),c=>c.charCodeAt(0));
+const hit=(x,y)=>{const i=Math.floor((x+10)/.2),j=Math.floor((y+6)/.2);if(i<0||j<0||i>=nav.w||j>=nav.h)return false;const k=j*nav.w+i;return bits[k>>3]>>(k&7)&1};
+const r=new T.WebGLRenderer({antialias:true,powerPreference:'high-performance'});r.setPixelRatio(Math.min(devicePixelRatio,2));r.toneMapping=T.ACESFilmicToneMapping;r.toneMappingExposure=.86;r.domElement.setAttribute('aria-label','3D pavilion. Walk with the arrow keys.');r.domElement.tabIndex=0;w.prepend(r.domElement);
+const sc=new T.Scene();sc.background=new T.Color(0x120d0a);sc.environment=new T.PMREMGenerator(r).fromScene(new RoomEnvironment(),.04).texture;
+sc.add(new T.HemisphereLight(0xfff0dc,0xc9ab86,.55));const d=new T.DirectionalLight(0xffe6c4,1.0);d.position.set(10,30,-34);sc.add(d);
+const fl=new T.Mesh(new T.PlaneGeometry(400,400),new T.MeshStandardMaterial({color:0x2b221c,roughness:.7}));fl.rotation.x=-Math.PI/2;fl.position.set(27,-.03,-8);sc.add(fl);
+const buf=await new Promise((ok,no)=>{const x=new XMLHttpRequest;x.open('GET','pavilion.glb');x.responseType='arraybuffer';x.onprogress=e=>$('pb').style.setProperty('--v',Math.min(100,e.loaded/16122212*100)+'%');x.onload=()=>x.status<400?ok(x.response):no(x.status);x.onerror=no;x.send()});
+const gl=await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).parseAsync(buf,'');sc.add(gl.scene);
+const lit=new T.Group;sc.add(lit);gl.scene.traverse(o=>{if(o.isMesh){const m=o.material;if(m.emissiveIntensity>1.6)m.emissiveIntensity=1.6;if(m.name.startsWith('Camouflage')){m.alphaTest=.5;m.transparent=false;m.side=T.DoubleSide}if(m.transparent)m.depthWrite=false;if(m.name==='Limestone floor'){m.envMapIntensity=.45;m.color.multiplyScalar(.62);m.roughness=.6}if(m.name.startsWith('PX_')){m.alphaTest=.4;m.transparent=false;m.depthWrite=true}for(const t of[m.map,m.emissiveMap,m.normalMap])if(t)t.anisotropy=8}});
+const layer=o=>{for(let p=o;p;p=p.parent)if(p.userData.layer)return p};
+const cam=new T.PerspectiveCamera(66,1,.08,300),oc=new OrbitControls(cam,r.domElement);oc.enabled=false;oc.enableDamping=true;oc.maxPolarAngle=1.5;oc.minDistance=4;oc.maxDistance=100;
+const m={x:27,y:21,a:0,p:0},key={};let cur='z1-drum',mode='walk',tour=0,steel=false,on=false,last=0;
+const R=nav.route,D=[0];for(let i=1;i<R.length;i++)D.push(D[i-1]+Math.hypot(R[i][0]-R[i-1][0],R[i][1]-R[i-1][1]));
+const at=s=>{let i=D.findIndex(v=>v>s);if(i<1)i=s<=0?1:R.length-1;const f=Math.min(1,Math.max(0,(s-D[i-1])/(D[i]-D[i-1])));return[R[i-1][0]+(R[i][0]-R[i-1][0])*f,R[i-1][1]+(R[i][1]-R[i-1][1])*f]};
+const face=(x,y)=>Math.atan2(y-m.y,x-m.x);
+const mark=k=>chips(k);const ui=()=>{if(tour||mode==='over')mark();$('tour').setAttribute('aria-pressed',!!tour);$('over').setAttribute('aria-pressed',mode==='over');$('steel').setAttribute('aria-pressed',steel);$('pad').hidden=mode==='over';$('tip').textContent=mode==='over'?'Drag to turn, scroll or pinch to zoom. Select the plan to step inside.':'Drag to look. Walk with the arrow keys or W A S D. Tap a business on the centre console.';for(const o of gl.scene.children[0]?.isScene?[]:gl.scene.children){const l=layer(o)?.userData.layer;o.visible=!steel||l==='Structure'||l==='Floor'||l==='Installation'||/jali/.test(o.name)}};
+const walk=()=>{mode='walk';oc.enabled=false};
+const over=()=>{mode='over';tour=0;oc.enabled=true;const n=cam.aspect<1?1.8:1;oc.target.set(27.5,0,-8);cam.position.set(27.5+11*n,21*n,-8-28*n);oc.update()};
+const go=(x,y,tx,ty)=>{walk();tour=0;for(let q=0;hit(x,y)&&q<200;q++){x+=.1*Math.cos(q);y+=.1*Math.sin(q)}m.x=x;m.y=y;m.p=0;if(tx!=null)m.a=face(tx,ty);ui()};
+const name=()=>{if(mode==='over')return steel?'Structure':'Overview';const{x,y}=m;if(y>16||x<0||x>55)return'Hall';if(x>35.6)return y>11.36?'Zone 4: Foundation':'Zone 2: Adani Enterprises';if(x>20)return'Zone 1: Adani Group';return y>10.5?'Zone 5: Realty, Digital, Education':'Zone 3: Listed companies'};
+const size=()=>{const W=w.clientWidth,H=w.clientHeight;if(W&&H){r.setSize(W,H,false);cam.aspect=W/H;cam.fov=W<H?78:64;cam.updateProjectionMatrix()}};const ro=new ResizeObserver(size);ro.observe(w);
+let zt='';const frame=t=>{const dt=Math.min(.05,(t-last)/1000);last=t;if(mode==='walk'){const f=(key.f?1:0)-(key.b?1:0),s=(key.sr?1:0)-(key.sl?1:0),u=(key.l?1:0)-(key.r?1:0);if((f||s||u)&&tour){tour=0;ui()}m.a+=u*1.7*dt;
+if(f||s){const v=2.8*dt,dx=(Math.cos(m.a)*f+Math.sin(m.a)*s)*v,dy=(Math.sin(m.a)*f-Math.cos(m.a)*s)*v,st=hit(m.x,m.y);if(st||!hit(m.x+dx,m.y))m.x+=dx;if(st||!hit(m.x,m.y+dy))m.y+=dy;m.x=Math.max(-14,Math.min(69,m.x));m.y=Math.max(.4,Math.min(36,m.y))}
+if(tour){tour+=1.5*dt;if(tour>=D[D.length-1]){tour=0;ui()}else{[m.x,m.y]=at(tour);let q=face(...at(tour+2.2))-m.a;q=Math.atan2(Math.sin(q),Math.cos(q));m.a+=q*Math.min(1,dt*2.6);m.p*=.96}}
+const e=1.66;cam.position.set(m.x,e,-m.y);cam.lookAt(m.x+Math.cos(m.a),e+Math.tan(m.p),-m.y-Math.sin(m.a))}else oc.update();
+$('me').hidden=mode==='over';$('me').style.left=Math.max(0,Math.min(100,(55-m.x)/.55))+'%';$('me').style.top=Math.max(0,Math.min(100,m.y/.16))+'%';const z=name();if(z!==zt)$('zn').textContent=zt=z;r.render(sc,cam)};
+// centre console: panel i sits at 90 - 12(i - 3) degrees, so Defence & Aerospace faces the gate
+const HC=[27.8,7.9];
+const pt=(a,R,z)=>new T.Vector3(HC[0]-R*Math.cos(a),z,-(HC[1]+R*Math.sin(a)));
+const choose=i=>{lit.clear();$('ent').hidden=i==null;if(i==null)return;const[n,z]=ENT[i],a=Math.PI/2-(i-3)*Math.PI/15,h=Math.PI/30,P=[];for(let k=0;k<=6;k++)P.push(pt(a-h+h*k/3,3.33,.972));for(let k=6;k>=0;k--)P.push(pt(a-h+h*k/3,2.77,1.147));lit.add(new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3(P,true,'catmullrom',.02),90,.013,6,true),new T.MeshBasicMaterial({color:0xffffff,toneMapped:false})));$('entn').textContent=n;$('entg').textContent={2:'Adani Enterprises zone',3:'Listed companies zone',4:'Foundation zone',5:'Realty, Digital and Education zone'}[z];$('entz').onclick=()=>show(ENTGO[i])};
+$('entx').onclick=()=>choose(null);
+const station=e=>{const b=r.domElement.getBoundingClientRect(),q=new T.Raycaster;q.setFromCamera(new T.Vector2((e.clientX-b.left)/b.width*2-1,1-(e.clientY-b.top)/b.height*2),cam);const h=q.ray.intersectPlane(new T.Plane(new T.Vector3(0,1,0),-1.04),new T.Vector3);if(!h)return;const x=HC[0]-h.x,y=-h.z-HC[1],R=Math.hypot(x,y);if(R<2.72||R>3.42)return;choose(((Math.round(3-(Math.atan2(y,x)-Math.PI/2)/(Math.PI/15))%30)+30)%30)};
+let moved=0,cv=r.domElement;let dn;cv.onpointerdown=e=>{if(mode==='walk'){moved=0;dn=[e.clientX,e.clientY];cv.setPointerCapture(e.pointerId)}};cv.onpointermove=e=>{if(!dn)return;if(tour){tour=0;ui()}moved+=Math.abs(e.clientX-dn[0])+Math.abs(e.clientY-dn[1]);m.a+=(e.clientX-dn[0])*.0042;m.p=Math.max(-.9,Math.min(.9,m.p+(e.clientY-dn[1])*.0034));dn=[e.clientX,e.clientY]};cv.onpointerup=e=>{if(dn&&moved<6&&mode==='walk')station(e);dn=null};cv.onpointercancel=()=>dn=null;
+const K={ArrowUp:'f',KeyW:'f',ArrowDown:'b',KeyS:'b',ArrowLeft:'l',ArrowRight:'r',KeyA:'sl',KeyD:'sr'};addEventListener('keydown',e=>{if(!on)return;if(K[e.code]){key[K[e.code]]=1;e.preventDefault()}});addEventListener('keyup',e=>{key[K[e.code]]=0});addEventListener('blur',()=>{for(const k in key)key[k]=0});
+for(const b of $('pad').children){const k=b.dataset.k;b.onpointerdown=e=>{b.setPointerCapture(e.pointerId);key[k]=1};b.onpointerup=b.onpointercancel=()=>key[k]=0;b.oncontextmenu=e=>e.preventDefault()}
+$('tour').onclick=()=>{if(tour)tour=0;else{walk();steel=false;tour=.01;[m.x,m.y]=at(0);m.a=face(...at(2))}ui()};$('over').onclick=()=>{if(mode==='over'){steel=false;show(cur)}else over();ui()};$('steel').onclick=()=>{steel=!steel;if(steel)over();ui()};
+$('mini').onclick=e=>{const b=$('mini').getBoundingClientRect(),x=55-(e.clientX-b.left)/b.width*55,y=(e.clientY-b.top)/b.height*16;go(x,Math.max(.6,y));ui()};
+$('ld').hidden=true;size();
+const show=k=>{choose(null);steel=false;cur=k;go(...S[k]);mark(k)};
+document.addEventListener('visibilitychange',()=>{last=performance.now()});
+size();$('ld').hidden=true;
+return{show,frame,stop(){on=false;r.setAnimationLoop(null)},start(k){on=true;size();show(k||cur);last=performance.now();r.setAnimationLoop(frame)}}}
+</script></body></html>
